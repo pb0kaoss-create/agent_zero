@@ -1,0 +1,7 @@
+{
+  "name": "pb0kaoss_create/agent_zero",
+  "title": "Web tools",
+  "description": "web_search and web_fetch for A0 Lite: DuckDuckGo search and page fetch, Exa as fallback.",
+  "version": "1.0.0",
+  "categories": ["web"]
+}
