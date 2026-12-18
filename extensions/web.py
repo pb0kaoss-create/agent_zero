@@ -14,7 +14,7 @@ import urllib.request
 
 from core import config
 
-from .tools import Result, tool
+from extensions.tools import Result, tool
 
 EXA = "https://api.exa.ai"
 UA = "a0lite-web/1.0"
